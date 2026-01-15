@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Crypto Wallet",
+  "version": "1.0.0",
+  "description": "Basic Ethereum wallet for managing ETH and ERC20 tokens",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "icons/icon16.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
